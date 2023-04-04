@@ -22,3 +22,33 @@
 > As a site visitor or authenticated user, I want to see the name of the application in the browser tab so that I can quickly find this app when I have other tabs open.
 > As a site visitor, I want quick access to the "Log In" or "Sign Up" button in the upper right of every page (actions/flow are in a separate feature).
 > As an authenticated user, I want quick access to a button to open the User Menu (menu/actions are in a separate feature).
+
+* Feature: Landing Page (if not logged in)
+> User Stories
+> As a site visitor, I want to see a list of categories and a signup window.
+
+* Feature: Landing Page (when you logged in) - List of All Posts
+> User Stories: 
+> As an authenticated user, I want to see a list of posts.
+
+* Feature: View Post Details
+> User Stories: 
+> As an authenticated user, I want to see a minimum of 1 image (preview image) on the post's details page with:
+> > Title, description of the post
+> > Author name, profile picture, number of followers, follow button
+> > Number of comments
+> > List of comments
+> > Input box to enter comments
+
+* Feature: Create a New Post
+> User Stories: 
+> As an authenticated user, I want to create a post to include in the listings.
+> As an authenticated user, if I make a mistake while creating a post, I want useful error messages (a.k.a. validation).
+> As an authenticated user, when I successfully create a post, I want to see its details immediately.
+
+* Feature: Create a New Board
+> User Stories: 
+> As an authenticated user, I want to create a board to include in the listings.
+> As an authenticated user, if I make a mistake while creating a board, I want useful error messages (a.k.a. validation).
+> As an authenticated user, when I successfully create a board, I want to see its details immediately.
+
