@@ -46,9 +46,40 @@
 > As an authenticated user, if I make a mistake while creating a post, I want useful error messages (a.k.a. validation).
 > As an authenticated user, when I successfully create a post, I want to see its details immediately.
 
+* Feature: Manage user posts
+> User Stories: 
+> As an authenticated user, I want to be able to view the posts I have posted in one place.
+> As an authenticated user, I want to be able to update a post I posted.
+> As an authenticated user, I want to be able to delete a post I posted.
+> As an authenticated user, if I have not posted any posts, I want to see a friendly message.
+
+* Feature: Update a Post
+> User Stories: 
+> As an authenticated user, I want to update a post I created.
+
+* Feature: Delete a Post
+> User Stories: 
+> As an authenticated user, I want to delete a post I created.
+> As an authenticated user, I want to be prompted to confirm deleting a post before it happens.
+
 * Feature: Create a New Board
 > User Stories: 
 > As an authenticated user, I want to create a board to include in the listings.
 > As an authenticated user, if I make a mistake while creating a board, I want useful error messages (a.k.a. validation).
 > As an authenticated user, when I successfully create a board, I want to see its details immediately.
 
+* Feature: Manage user boards
+> User Stories: 
+> As an authenticated user, I want to be able to view the boards I have posted in one place.
+> As an authenticated user, I want to be able to update a board I posted.
+> As an authenticated user, I want to be able to delete a board I posted.
+> As an authenticated user, if I have not posted any boards, I want to see a friendly message.
+
+* Feature: Update a Board
+> User Stories: 
+> As an authenticated user, I want to update a board I created.
+
+* Feature: Delete a Board
+> User Stories: 
+> As an authenticated user, I want to delete a board I created.
+> As an authenticated user, I want to be prompted to confirm deleting a board before it happens.
