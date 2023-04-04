@@ -1,4 +1,3 @@
-Welcome to the interestme wiki!
 Interestme, a Pinterest clone, is a website for users to share images/videos.
 
 1. Pins
