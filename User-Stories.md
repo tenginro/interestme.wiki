@@ -90,3 +90,16 @@
   * User Stories: 
      * As an authenticated user, I want to delete a board I created.
      * As an authenticated user, I want to be prompted to confirm deleting a board before it happens.
+
+* Feature: Follow
+  * User Stories: 
+     * As an authenticated user, I want to follow other users.
+
+* Feature: details of followers and followerings
+  * User Stories: 
+     * As an authenticated user, I want to see a list of followers.
+     * As an authenticated user, I want to see a list of followings.
+
+* Feature: Unfollow
+  * User Stories: 
+     * As an authenticated user, I want to unfollow other users.
