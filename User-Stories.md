@@ -47,7 +47,6 @@
          * Author name, profile picture, number of followers, follow button
          * Number of comments
          * List of comments
-         * Input box to enter comments
 
 * Feature: View Board Details
   * User Stories: 
