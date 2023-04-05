@@ -31,6 +31,15 @@
   * User Stories: 
      * As an authenticated user, I want to see a list of posts.
 
+* Feature: View Profile Details
+  * User Stories: 
+     * As an authenticated user, I want to see the profile details page with:
+         * Username, name, description
+         * Number of followers, followings
+         * Posts the user created
+         * Posts the user saved
+
+
 * Feature: View Post Details
   * User Stories: 
      * As an authenticated user, I want to see a minimum of 1 image (preview image) on the post's details page with:
