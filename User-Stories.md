@@ -3,7 +3,7 @@
      * As a site visitor (when not signed in). I want to be able to sign in from any page.
      * As a user, I want to be able to press a single button to successfully log in to a "demo" account.
      * As an authenticated user, I want to refresh any page I'm on and stay signed in.
-
+> 
 * Feature: User Menu and Log Out
   * User Stories: 
      * As an authenticated user (signed in), I want to be able to sign out from any page.
@@ -27,55 +27,55 @@
   * User Stories
      * As a site visitor, I want to see a list of categories and a signup window.
 
-* Feature: Landing Page (when you logged in) - List of All Posts
+* Feature: Landing Page (when you logged in) - List of All Pins
   * User Stories: 
-     * As an authenticated user, I want to see a list of posts.
+     * As an authenticated user, I want to see a list of pins.
 
 * Feature: View Profile Details
   * User Stories: 
      * As an authenticated user, I want to see the profile details page with:
          * Username, name, description
          * Number of followers, followings
-         * Posts the user created
-         * Posts the user saved
+         * Pins the user created
+         * Pins the user saved
 
 
-* Feature: View Post Details
+* Feature: View Pin Details
   * User Stories: 
-     * As an authenticated user, I want to see a minimum of 1 image (preview image) on the post's details page with:
-         * Title, description of the post
+     * As an authenticated user, I want to see a minimum of 1 image (preview image) on the pin's details page with:
+         * Title, description of the pin
          * Author name, profile picture, number of followers, follow button
          * Number of comments
          * List of comments
 
 * Feature: View Board Details
   * User Stories: 
-     * As an authenticated user, I want to see a minimum of 1 post (preview post) on the board's details page with:
+     * As an authenticated user, I want to see a minimum of 1 pin (preview pin) on the board's details page with:
          * Title of the board
-         * Number of posts
-         * List of posts
+         * Number of pins
+         * List of pins
 
-* Feature: Create a New Post
+* Feature: Create a New Pin
   * User Stories: 
-     * As an authenticated user, I want to create a post to include in the listings.
-     * As an authenticated user, if I make a mistake while creating a post, I want useful error messages (a.k.a. validation).
-     * As an authenticated user, when I successfully create a post, I want to see its details immediately.
+     * As an authenticated user, I want to create a pin to include in the listings.
+     * As an authenticated user, if I make a mistake while creating a pin, I want useful error messages (a.k.a. validation).
+     * As an authenticated user, when I successfully create a pin, I want to see its details immediately.
 
-* Feature: Manage user posts
+* Feature: Manage user pins
   * User Stories: 
-     * As an authenticated user, I want to be able to view the posts I have posted in one place.
-     * As an authenticated user, I want to be able to update a post I posted.
-     * As an authenticated user, I want to be able to delete a post I posted.
-     * As an authenticated user, if I have not posted any posts, I want to see a friendly message.
+     * As an authenticated user, I want to be able to view the pins I have pined in one place.
+     * As an authenticated user, I want to be able to update a pin I pinned.
+     * As an authenticated user, I want to be able to delete a pin I pinned.
+     * As an authenticated user, if I have not pined any pins, I want to see a friendly message.
 
-* Feature: Update a Post
+* Feature: Update a Pin
   * User Stories: 
-     * As an authenticated user, I want to update a post I created.
+     * As an authenticated user, I want to update a pin I created.
 
-* Feature: Delete a Post
+* Feature: Delete a Pin
   * User Stories: 
-     * As an authenticated user, I want to delete a post I created.
-     * As an authenticated user, I want to be prompted to confirm deleting a post before it happens.
+     * As an authenticated user, I want to delete a pin I created.
+     * As an authenticated user, I want to be prompted to confirm deleting a pin before it happens.
 
 * Feature: Create a New Board
   * User Stories: 
@@ -85,10 +85,10 @@
 
 * Feature: Manage user boards
   * User Stories: 
-     * As an authenticated user, I want to be able to view the boards I have posted in one place.
-     * As an authenticated user, I want to be able to update a board I posted.
-     * As an authenticated user, I want to be able to delete a board I posted.
-     * As an authenticated user, if I have not posted any boards, I want to see a friendly message.
+     * As an authenticated user, I want to be able to view the boards I have pinned in one place.
+     * As an authenticated user, I want to be able to update a board I pinned.
+     * As an authenticated user, I want to be able to delete a board I pinned.
+     * As an authenticated user, if I have not pinned any boards, I want to see a friendly message.
 
 * Feature: Update a Board
   * User Stories: 
@@ -103,7 +103,7 @@
   * User Stories: 
      * As an authenticated user, I want to follow other users.
 
-* Feature: details of followers and followerings
+* Feature: details of followers and followings
   * User Stories: 
      * As an authenticated user, I want to see a list of followers.
      * As an authenticated user, I want to see a list of followings.
