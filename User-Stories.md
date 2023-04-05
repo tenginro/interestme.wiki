@@ -40,6 +40,13 @@
          * List of comments
          * Input box to enter comments
 
+* Feature: View Board Details
+  * User Stories: 
+     * As an authenticated user, I want to see a minimum of 1 post (preview post) on the board's details page with:
+         * Title of the board
+         * Number of posts
+         * List of posts
+
 * Feature: Create a New Post
   * User Stories: 
      * As an authenticated user, I want to create a post to include in the listings.
