@@ -1,6 +1,6 @@
 * Feature: Log in
   * User Stories: 
-     * As a site visitor (when not signed in). I want to be able to sign in from any page.
+     * As a site visitor (when is not signed in). I want to be able to sign in from any page.
      * As a user, I want to be able to press a single button to successfully log in to a "demo" account.
      * As an authenticated user, I want to refresh any page I'm on and stay signed in.
 > 
@@ -8,6 +8,7 @@
   * User Stories: 
      * As an authenticated user (signed in), I want to be able to sign out from any page.
      * As an authenticated user, I want to be able to view my account information from any page.
+     * As an authenticated user, it will redirect to profile page when I click on profile image/icon. 
 
 * Feature: Sign Up
   * User Stories: 
@@ -27,17 +28,17 @@
   * User Stories
      * As a site visitor, I want to see a list of categories and a signup window.
 
-* Feature: Landing Page (when you logged in) - List of All Pins
+* Feature: Landing Page (when I am logged in) - List of All Pins
   * User Stories: 
      * As an authenticated user, I want to see a list of pins.
 
 * Feature: View Profile Details
   * User Stories: 
      * As an authenticated user, I want to see the profile details page with:
-         * Username, name, description
-         * Number of followers, followings
-         * Pins the user created
-         * Pins the user saved
+         * Username, first name, last name, description
+         * Number of followers and followings
+         * Pins I created
+         * Pins I saved
 
 
 * Feature: View Pin Details
