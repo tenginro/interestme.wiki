@@ -5,10 +5,6 @@ Welcome to the interestme wiki!
 
 `# interestme Database Schema
 
-![dbdiagram]
-
-[dbdiagram]: ./assets/dbDiagram.png
-
 ## Tables
 - users
 - boards
