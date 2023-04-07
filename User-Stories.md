@@ -37,6 +37,7 @@
      * As an authenticated user, I want to see the profile details page with:
          * Username, first name, last name, description
          * Number of followers and followings
+         * Boards I created
          * Pins I created
          * Pins I saved
 
