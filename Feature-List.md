@@ -12,7 +12,7 @@ Interestme, a Pinterest clone, is a website for users to share images/videos.
      - UPDATE
      - DELETE
 
-3. Profile/User
+3. Profile
      - CREATE
      - READ
 
