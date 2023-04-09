@@ -1,5 +1,5 @@
 ```js
-pinData = { id, name, url, description, category_id, user_id };
+pinData = { id, name, url, description, category(name), user_id };
 userData = {email, id, username};
 boardData= {id, user_id, name, description, board_cover, secret}
 
