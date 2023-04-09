@@ -1,0 +1,34 @@
+pinData = { id, name, url, description, category_id, user_id };
+userData = {email, id, username};
+boardData= {id, user_id, name, description, board_cover, secret}
+
+store = {
+  session: {
+    user: userData,
+  },
+  pins: {
+    allPins: {
+      [pinId]: pinData,
+    },
+    singlePin: {
+      pinData,
+      User: {
+        userData,
+      },
+    },
+  },
+  boards: {
+    allBoards: {
+      [boardId]: boardData,
+    },
+    singleBoard: {
+      boardData,
+      Pins: {
+        pinData,
+      },
+      User: {
+        userData,
+      },
+    },
+  },
+};
