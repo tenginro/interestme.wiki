@@ -9,7 +9,7 @@ Interestme, a Pinterest clone, is a website for users to share images/videos.
 2. Boards
      - CREATE
      - READ 
-           (read all boards that the user owned - /api/boards/current)
+           (read all boards that the user owned - /api/boards)
      - UPDATE
      - DELETE
 
