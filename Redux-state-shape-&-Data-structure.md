@@ -1,5 +1,5 @@
 ```js
-backend return data structure for error {message: "", statusCode: , errors: }
+backend return data structure for error {message: "", errors: }
 
 pinData = { id, name, url, description, category(name), user_id };
 userData = {email, id, username};
