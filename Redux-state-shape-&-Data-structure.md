@@ -1,7 +1,7 @@
 ```js
 backend return data structure for error {message: "", errors: }
 
-pinData = { id, name, url, description, category(name), user_id };
+pinData = { id, name, url, description, category(name), user_id, boards, user_saved };
 userData = {email, id, username};
 boardData= {id, user_id, name, description, board_cover, secret}
 
