@@ -26,4 +26,10 @@ Interestme, a Pinterest clone, is a website for users to share images/videos.
 4. Follows
      - CREATE
      - READ
+       - /api/auth/login
+           (read followings for the current user)
+           (read followers for the current user)
+       - /api/users/<int:id>
+           (read followings for another user)
+           (read followers for another user)
      - DELETE
