@@ -30,8 +30,6 @@ Welcome to the interestme wiki!
 | *email* | String(255) | Not Null |
 | *hashed_password* | String(50) | Not Null |
 | *about* | String(255) | |
-| *created_at* | Date | Current Timestamp |
-| *updated_at* | Date | Current Timestamp |
 
 ## `boards`
 | **Column Name** | **Data Type** | **Details** |
@@ -42,8 +40,6 @@ Welcome to the interestme wiki!
 | *description* | String(255) | Not Null |
 | *board_cover* | String(255) | Not Null |
 | *secret* | Boolean | Default `False` |
-| *created_at* | Date | Current Timestamp |
-| *updated_at* | Date | Current Timestamp |
 
 ## `pins`
 | **Column Name** | **Data Type** | **Details** |
@@ -55,8 +51,6 @@ Welcome to the interestme wiki!
 | *description* | String(255) | Not Null |
 | *category* | String(50) | |
 | *url* | String(255) | |
-| *created_at* | Date | Current Timestamp |
- *updated_at* | Date | Current Timestamp | 
 
 ## `follows`
 | **Column Name** | **Data Type** | **Details** |
@@ -64,6 +58,5 @@ Welcome to the interestme wiki!
 | *id* | Integer | Primary Key, Not Null |
 | *user_id* | Integer | Foreign Key References `users.id` |
 | *following_id* | Integer | Foreign Key References 'users.id', Not Null |
-| *created_at* | Date | Current Timestamp |
-| *updated_at* | Date | Current Timestamp |
+
 `
