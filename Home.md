@@ -11,5 +11,5 @@
 ##  [Redux state shape & Data structure](https://github.com/tenginro/interestme/wiki/Redux-state-shape-&-Data-structure)
 * `Pseudo code for the Redux store state`
 
-##  [User Story]()
+##  [User Story](https://github.com/tenginro/interestme/wiki/User-Stories)
 * `Details on the app features`
