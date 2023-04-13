@@ -1,7 +1,8 @@
 Welcome to the interestme wiki!
 
+<img width="903" alt="Screenshot 2023-04-12 at 21 33 49" src="https://user-images.githubusercontent.com/108156588/231623254-9307c28f-f7ea-4b29-9c14-23fc14e9ac29.png">
 
-![dbDiagram](https://user-images.githubusercontent.com/108156588/230241330-4bc59aa0-a5e5-4dc4-b402-e3dd23bf3f01.png)
+
 
 `# interestme Database Schema
 
@@ -11,13 +12,6 @@ Welcome to the interestme wiki!
 - pins
 - board_pins
 - follows
-
-
-## Relationships
-- ONE User has MANY Boards
-- One User has MANY Pins
-- ONE User has MANY Follows
-- MANY Boards have MANY Pins
 
 
 ## `users`
