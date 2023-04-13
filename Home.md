@@ -2,7 +2,7 @@
 ***
 #  `Welcome to the interestme wiki!`
 
-##  [Database Schema]()
+##  [Database Schema](https://github.com/tenginro/interestme/wiki/DB-Schema)
 * `Schema of the SQLite3 database.`
 
 ##  [Feature List & Backend Routes]()
