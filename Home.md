@@ -5,5 +5,5 @@
 ##  [Database Schema](https://github.com/tenginro/interestme/wiki/DB-Schema)
 * `Schema of the SQLite3 database.`
 
-##  [Feature List & Backend Routes]()
+##  [Feature List & Backend Routes](https://github.com/tenginro/interestme/wiki/Feature-List-&-Backend-Routes)
 * `Details on the app features`
