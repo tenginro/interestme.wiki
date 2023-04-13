@@ -8,5 +8,8 @@
 ##  [Feature List & Backend Routes](https://github.com/tenginro/interestme/wiki/Feature-List-&-Backend-Routes)
 * `Details on the app features`
 
-##  [Redux state shape & Data structure]()
+##  [Redux state shape & Data structure](https://github.com/tenginro/interestme/wiki/Redux-state-shape-&-Data-structure)
 * `Pseudo code for the Redux store state`
+
+##  [User Story]()
+* `Details on the app features`
