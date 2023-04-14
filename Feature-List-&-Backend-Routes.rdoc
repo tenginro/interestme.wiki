@@ -19,11 +19,11 @@ Interestme, a Pinterest clone, is a website for users to share images/videos.
      - READ 
            (read all pins created by the current user -  /api/pins/current) 
            (read all boards and pins saved by the current user -    /api/boards)
-4. Save a Pin
+4. Save/Unsave a pin
      - CREATE (save a pin to profile or board  -  /api/pins/<int:id>/save)
      - DELETE (unsave a pin   -  /api/pins/<int:id>/unsave )
 
-4. Follows
+4. Follow/Unfollow user
      - CREATE (follow a user  - /api/users/<int:id>/follow)
      - READ 
        - /api/auth/login
