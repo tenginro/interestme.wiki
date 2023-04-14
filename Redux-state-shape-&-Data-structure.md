@@ -18,7 +18,6 @@ store = {
       User: {
         userData,
       },
-      (to discuss) MoreLikeThis:{ Pins: { [pinId]: url }
     },
   },
   boards: {
