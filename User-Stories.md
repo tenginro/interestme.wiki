@@ -67,7 +67,7 @@
   * User Stories: 
      * As an authenticated user, the create a pin page will let me drag/drop a pin image, add a pin name, and description, and create the pin.
      * As an authenticated user, I want to create a pin to include in the listings.
-     * As an authenticated user, if I make a mistake while creating a pin, I want useful error messages (a.k.a. validation).
+     * As an authenticated user, if I miss any input while creating a pin, I want useful error messages (a.k.a. validation). If the image url is not valid, a default image will be shown in the created pin. 
      * As an authenticated user, when I successfully create a pin, I want to see its details immediately.
 
 * Feature: Manage user pins
